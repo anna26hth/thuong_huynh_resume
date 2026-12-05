@@ -1,2 +1,5 @@
-# thuong_huynh_resume
-Resume of Thuong (Anna) Huynh | Data Analytics &amp; Business Intelligence
+# Thuong (Anna) Huynh - Resume
+
+**Data Analytics & Business Intelligence**
+
+[View my resume (PDF)](Thuong_Huynh.pdf) · [Portfolio](https://anna26hth.github.io/anna26hth/) · [LinkedIn](https://www.linkedin.com/in/anna26hth/)
